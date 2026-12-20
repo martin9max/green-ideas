@@ -2,13 +2,23 @@
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "green-ideas.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "green-ideas.vercel.app"
+        }
+      ],
       "destination": "https://www.greenideas.solutions/",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "green-ideas.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "green-ideas.vercel.app"
+        }
+      ],
       "destination": "https://www.greenideas.solutions/:path*",
       "permanent": true
     }
@@ -16,11 +26,31 @@
   "headers": [
     {
       "source": "/(media|logos)/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/politika-privatnosti",
+      "destination": "/politika-privatnosti/index.html"
+    },
+    {
+      "source": "/uslovi-koriscenja",
+      "destination": "/uslovi-koriscenja/index.html"
     }
   ]
 }

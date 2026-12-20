@@ -2,11 +2,11 @@ import { useState } from 'react'
 import { Menu, X, Phone } from 'lucide-react'
 
 const links = [
-  { href: '#usluge', label: 'Usluge' },
-  { href: '#kalkulator', label: 'Procena uštede' },
-  { href: '#klijenti', label: 'Reference' },
-  { href: '#faq', label: 'Pitanja' },
-  { href: '#kontakt', label: 'Kontakt' },
+  { href: '/#usluge', label: 'Usluge' },
+  { href: '/#kalkulator', label: 'Procena uštede' },
+  { href: '/#klijenti', label: 'Reference' },
+  { href: '/#faq', label: 'Pitanja' },
+  { href: '/#kontakt', label: 'Kontakt' },
 ]
 
 export default function Header() {
@@ -15,7 +15,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 left-0 right-0 z-[99999] bg-forest-950 border-b border-white/10">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between h-[4.5rem] py-3">
-        <a href="#hero" className="flex items-center gap-2.5 shrink-0">
+        <a href="/#hero" className="flex items-center gap-2.5 shrink-0">
           <img
             src="/logos/green-ideas-logo-96.webp"
             width="44"
@@ -52,7 +52,7 @@ export default function Header() {
             +381 65 9133122
           </a>
           <a
-            href="#kontakt"
+            href="/#kontakt"
             className="rounded-full bg-gold-500 hover:bg-gold-400 text-ink-900 font-semibold text-sm px-5 py-2.5 transition-colors"
           >
             Zatražite ponudu
@@ -96,7 +96,7 @@ export default function Header() {
             ))}
             
             <a
-              href="#kontakt"
+              href="/#kontakt"
               onClick={() => setOpen(false)}
               className="mt-6 text-center rounded-full bg-gold-500 text-ink-900 font-semibold px-5 py-3.5 shadow-md"
             >

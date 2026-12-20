@@ -36,7 +36,8 @@ export function structuredData() {
       { '@type': 'ContactPoint', telephone: '+381659133122', contactType: 'customer service', areaServed: 'RS', availableLanguage: ['sr', 'en'] },
       { '@type': 'ContactPoint', telephone: '+381645022442', contactType: 'sales', areaServed: 'RS', availableLanguage: ['sr', 'en'] },
     ],
-    sameAs: ['https://www.instagram.com/greenideas_belgrade/'],
+    sameAs: ['https://www.instagram.com/greenideas_belgrade/', 'https://www.google.com/maps?cid=14536538136120251384'],
+    hasMap: 'https://www.google.com/maps?cid=14536538136120251384',
     knowsAbout: ['solarni paneli', 'solarni sistemi', 'solarne elektrane', 'kupac-proizvođač', 'on-grid', 'off-grid', 'fotonaponski sistemi'],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',

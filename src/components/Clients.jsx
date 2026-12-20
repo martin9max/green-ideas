@@ -1,4 +1,5 @@
 import { clients } from '../data/content'
+import Reviews from './Reviews'
 
 // Dva reda sa različitim logoima (nikad se isti logo ne pojavljuje u oba reda).
 const rowA = clients.filter((_, i) => i % 2 === 0)
@@ -63,6 +64,8 @@ export default function Clients() {
         <Row items={rowA} />
         <Row items={rowB} reverse />
       </div>
+
+      <Reviews />
     </section>
   )
 }

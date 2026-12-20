@@ -87,3 +87,25 @@ export const stats = [
   { value: '30', unit: 'god.', label: 'Životni vek sistema' },
   { value: '100', unit: '%', label: 'Ključ u ruke' },
 ]
+// Google recenzije sa Google Business profila (prepisane, ispravljene samo slovne greške).
+// Kad stignu nove, dodaj ih ovde i ažuriraj ocenu i broj.
+export const googleReviews = {
+  rating: '5,0',
+  count: 4,
+  profileUrl: 'https://www.google.com/maps?cid=14536538136120251384',
+  writeUrl: 'https://search.google.com/local/writereview?placeid=ChIJHxBwX1J7WkcR-NNdu2oovMk',
+  items: [
+    {
+      name: 'Brvnara Afrodita',
+      text: 'Uradjeni paneli 10kw, sve pohvale za kompaniju na svakom detalju u projektovanju i izradi… svaka preporuka za ove momke! Nisu je samo postavili i pustili u rad, nego su sve vreme i evo posle godinu dana dostupni za svako pitanje ili bilo koji problem. Hvala Miljanu i Saši na neizmernom trudu i profesionalnom radu. Srećno u daljem radu!!!',
+    },
+    {
+      name: 'Miroslav Rasic',
+      text: 'Sve pohvale za firmu Green Ideas! Profesionalni, ažurni, tačni i korektni od početka do kraja realizacije. Veliko zadovoljstvo ostvarenom saradnjom. Iskrena preporuka i puno uspeha u daljem radu!',
+    },
+    {
+      name: 'FaL1 koR1',
+      text: 'Solarna elektrana je postavljena veoma kvalitetno i uredno. Ekipa je bila profesionalna, organizovana i efikasna. Sve je urađeno kako je dogovoreno, uz odličnu komunikaciju tokom celog procesa. Sve preporuke!',
+    },
+  ],
+}
