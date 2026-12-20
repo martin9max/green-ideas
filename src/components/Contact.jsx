@@ -31,9 +31,6 @@ export default function Contact() {
     <section id="kontakt" className="bg-forest-950 py-24 sm:py-32">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-5 gap-14">
         <div className="lg:col-span-2">
-          <p className="font-mono text-xs tracking-[0.25em] uppercase text-leaf-400 mb-3">
-            Kontakt
-          </p>
           <h2 className="font-display font-extrabold text-4xl sm:text-5xl text-cream-50 tracking-tight text-balance">
             Popričajmo o
             <br /> vašem krovu.

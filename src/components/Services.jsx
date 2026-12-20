@@ -28,9 +28,6 @@ export default function Services() {
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
         <div className="flex items-end justify-between flex-wrap gap-6 mb-14">
           <div>
-            <p className="font-mono text-xs tracking-[0.25em] uppercase text-leaf-400 mb-3">
-              Šta radimo
-            </p>
             <h2 className="font-display font-extrabold text-4xl sm:text-5xl text-cream-50 tracking-tight text-balance">
               Od proračuna do
               <br />
@@ -85,12 +82,6 @@ export default function Services() {
                 className="relative min-h-[420px] grid sm:grid-cols-[1.15fr_0.85fr] items-stretch cursor-grab active:cursor-grabbing"
               >
                 <div className="relative z-10 flex flex-col justify-center p-9 sm:p-12">
-                  <div className="flex items-center gap-3 mb-5">
-                    <span className="h-[2px] w-6 bg-leaf-400 rounded-full shrink-0" />
-                    <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-leaf-400 font-bold">
-                      Korak {current.id} · {current.short}
-                    </span>
-                  </div>
                   <h3 className="font-display font-bold text-2xl sm:text-3xl text-cream-50 tracking-tight mb-4">
                     {current.title}
                   </h3>

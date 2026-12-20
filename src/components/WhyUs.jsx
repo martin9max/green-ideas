@@ -44,9 +44,6 @@ export default function WhyUs() {
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-2xl mx-auto text-center mb-14"
         >
-          <p className="font-mono text-xs tracking-[0.25em] uppercase text-leaf-400 mb-3">
-            Naš pristup
-          </p>
           <h2 className="font-display font-extrabold text-4xl sm:text-5xl text-cream-50 tracking-tight text-balance">
             Zašto klijenti biraju Green Ideas
           </h2>

@@ -28,7 +28,6 @@ export default function Reviews() {
   return (
     <div id="recenzije" className="max-w-7xl mx-auto px-5 sm:px-8 mt-20 scroll-mt-24">
       <div className="text-center mb-10">
-        <p className="font-mono text-xs tracking-[0.25em] uppercase text-leaf-500 mb-3">Recenzije</p>
         <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-ink-900 tracking-tight">
           Šta kažu naši klijenti
         </h2>

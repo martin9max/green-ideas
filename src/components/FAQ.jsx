@@ -10,7 +10,6 @@ export default function FAQ() {
     <section id="faq" className="bg-cream-50 py-24 sm:py-32">
       <div className="max-w-4xl mx-auto px-5 sm:px-8">
         <div className="text-center mb-14">
-          <p className="font-mono text-xs tracking-[0.25em] uppercase text-leaf-500 mb-3">FAQ</p>
           <h2 className="font-display font-extrabold text-4xl sm:text-5xl text-ink-900 tracking-tight">
             Najčešća pitanja o solarnim panelima
           </h2>

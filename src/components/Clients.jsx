@@ -43,9 +43,6 @@ export default function Clients() {
   return (
     <section id="klijenti" className="bg-cream-100 py-24 sm:py-28">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 mb-12 text-center">
-        <p className="font-mono text-xs tracking-[0.25em] uppercase text-leaf-500 mb-3">
-          Poverenje
-        </p>
         <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-ink-900 tracking-tight">
           Naši klijenti
         </h2>

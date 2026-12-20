@@ -24,12 +24,6 @@ export default function Hero() {
           <div
             className="max-w-3xl mx-auto w-full px-5 sm:px-8 flex flex-col items-center text-center gap-6"
           >
-            <p
-              style={{ animationDelay: '0.15s' }}
-              className="hero-in font-mono text-xs sm:text-sm tracking-[0.25em] uppercase text-leaf-400"
-            >
-              Solarni paneli · On-grid i off-grid sistemi
-            </p>
 
             <h1
               style={{ animationDelay: '0.27s' }}
