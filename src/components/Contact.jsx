@@ -36,7 +36,7 @@ export default function Contact() {
             <br /> vašem krovu.
           </h2>
           <p className="text-cream-100/70 leading-relaxed mt-6 max-w-sm">
-            Pošaljite upit i javićemo vam se u roku od 24h da dogovorimo besplatan obilazak
+            Pošaljite upit i javićemo vam se u roku od 24 sata da dogovorimo besplatan obilazak
             objekta i pripremu elaborata.
           </p>
 
@@ -66,7 +66,7 @@ export default function Contact() {
               name="message"
               rows={4}
               required
-              placeholder="Recite nam nešto o vašem krovu i potrošnji..."
+              placeholder="Recite nam nešto o vašem krovu i potrošnji…"
               className="w-full rounded-xl bg-forest-950/60 border border-cream-50/15 text-cream-50 placeholder:text-cream-100/30 px-4 py-3 outline-none focus:border-leaf-500 transition-colors resize-none"
             />
           </div>

@@ -51,7 +51,7 @@ export default function Reviews() {
               <Stars />
               <GoogleG />
             </div>
-            <blockquote className="mt-4 text-ink-700 leading-relaxed text-[15px] flex-1">„{r.text}"</blockquote>
+            <blockquote className="mt-4 text-ink-700 leading-relaxed text-[15px] flex-1">„{r.text}“</blockquote>
             <div className="mt-6 flex items-center gap-3">
               <span className="grid place-items-center h-10 w-10 rounded-full bg-forest-900 text-cream-50 font-display font-bold">
                 {r.name.charAt(0).toUpperCase()}

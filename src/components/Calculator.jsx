@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
 import { Zap, ArrowRight, MapPin } from 'lucide-react'
 
-const ROOF_TYPES = ['Crep', 'Lim', 'Ravan/drugi']
+const ROOF_TYPES = ['Crep', 'Lim', 'Ravan / drugi']
 
 // EPS tarifne zone (mesečno, cena aktivne energije sa PDV-om, bez fiksnih naknada
 // za prenos/distribuciju). Zelena 0-350 kWh, plava 350-1.200 kWh, crvena preko 1.200 kWh.
@@ -64,8 +64,9 @@ function regionFor(cityInput) {
 
 // Tip krova: ravan krov dozvoljava optimalan nagib/orijentaciju bez obzira na
 // orijentaciju same zgrade, pa nosi blagi bonus u proizvodnji.
-const ROOF_MULTIPLIER = { Crep: 1.0, Lim: 1.0, 'Ravan/drugi': 1.05 }
+const ROOF_MULTIPLIER = { Crep: 1.0, Lim: 1.0, 'Ravan / drugi': 1.05 }
 
+const sr1 = (n) => n.toLocaleString('sr-RS', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
 const BASE_KWH_PER_KWP_MONTH = 100 // ~1.200 kWh/kWp godišnje, konzervativan prosek za Srbiju
 const EUR_TO_RSD = 117.3
 const CO2_KG_PER_KWH = 0.67 // prosečan intenzitet CO2 srpske elektro-mreže
@@ -104,12 +105,12 @@ export default function Calculator() {
     const co2KgValue = Math.round(annualProductionKwh * CO2_KG_PER_KWH)
 
     return {
-      kwp: kwpClamped.toFixed(1),
+      kwp: sr1(kwpClamped),
       savingsPct: pct,
       savingsRsd: monthlySavingsRsd,
       panels: panelCount,
       priceEur: priceEurValue,
-      paybackYears: paybackYearsValue.toFixed(1),
+      paybackYears: sr1(paybackYearsValue),
       co2Kg: co2KgValue,
     }
   }, [kwh, roof, detectedRegion])
@@ -185,7 +186,7 @@ export default function Calculator() {
                   type="text"
                   value={city}
                   onChange={(e) => setCity(e.target.value)}
-                  placeholder="npr. Negotin"
+                  placeholder="npr. Beograd"
                   className="w-full rounded-xl bg-forest-950/60 border border-cream-50/15 text-cream-50 placeholder:text-cream-100/30 px-4 py-3 outline-none focus:border-leaf-500 transition-colors"
                 />
                 {detectedRegion && (
@@ -212,8 +213,8 @@ export default function Calculator() {
 
               <div className="grid grid-cols-3 gap-3 mt-6 pt-5 border-t border-cream-50/10">
                 <MiniStat label="Panela" value={panels} />
-                <MiniStat label="Cena (okvirno)" value={`~${priceEur.toLocaleString('sr-RS')}€`} />
-                <MiniStat label="CO₂ / god." value={`${(co2Kg / 1000).toFixed(1)}t`} />
+                <MiniStat label="Cena (okvirno)" value={`~${priceEur.toLocaleString('sr-RS')} €`} />
+                <MiniStat label="CO₂ / god." value={`${sr1(co2Kg / 1000)} t`} />
               </div>
 
               <a
@@ -228,7 +229,7 @@ export default function Calculator() {
 
           <p className="text-cream-100/40 text-xs mt-8 leading-relaxed">
             * Procena je zasnovana na aktuelnim tarifnim zonama Elektroprivrede Srbije (zelena do 350 kWh,
-            plava 350-1.200 kWh, crvena preko 1.200 kWh), proseku insolacije po regionima Srbije, tipu krova
+            plava 350–1.200 kWh, crvena preko 1.200 kWh), proseku insolacije po regionima Srbije, tipu krova
             i tržišnom rasponu cena solarnih sistema ključ u ruke (bez državne subvencije, koja može pokriti
             do 50% troška, maksimalno 420.000 RSD, kroz opštinske javne pozive Ministarstva rudarstva i
             energetike). CO₂ ušteda računata je po proseku emisija srpske elektro-mreže. Konačan proračun

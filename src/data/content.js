@@ -64,7 +64,7 @@ export const faqs = [
     a: 'Za prosečno domaćinstvo, od potpisivanja ugovora do puštanja sistema u rad prođe obično 2 do 3 nedelje, u zavisnosti od dostupnosti opreme i procedure kod distributera struje.',
   },
   {
-    q: 'Šta znači status "kupac-proizvođač"?',
+    q: 'Šta znači status „kupac-proizvođač“?',
     a: 'To je status koji vam omogućava da višak proizvedene struje predajete u mrežu i umanjujete svoj račun za struju koju kasnije preuzimate iz mreže. Mi pripremamo i predajemo kompletnu dokumentaciju za dobijanje ovog statusa.',
   },
   {
@@ -82,7 +82,7 @@ export const faqs = [
 ]
 
 export const stats = [
-  { value: '3-10', unit: 'kW', label: 'Snaga sistema' },
+  { value: '3–10', unit: 'kW', label: 'Snaga sistema' },
   { value: '50', unit: '%', label: 'Ušteda na računu' },
   { value: '30', unit: 'god.', label: 'Životni vek sistema' },
   { value: '100', unit: '%', label: 'Ključ u ruke' },
